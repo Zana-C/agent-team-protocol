@@ -1,0 +1,2 @@
+# Append-only log: concurrent appends from different branches merge without conflicts.
+AGENT_LOG.md merge=union
